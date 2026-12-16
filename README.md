@@ -1,6 +1,6 @@
 # islamkamran.github.io
 
-Personal portfolio of **Muhammad Islam Kamran**, AI Engineer, LLM agents, RAG & Python / FastAPI (Dubai, UAE).
+Personal portfolio of **Muhammad Islam Kamran**, Python Backend / Full Stack Team Lead — AI agents, RAG & FastAPI/Django (Sharjah/Dubai, UAE).
 
 Live: https://islamkamran.github.io
 
